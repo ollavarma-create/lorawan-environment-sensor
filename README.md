@@ -16,3 +16,10 @@ Install PlatformIO, configure device-specific credentials in `src/settings.h` lo
 Migrated baseline; build and hardware validation pending in this repository. Future work: finer temperature resolution, sensor fault handling and battery calibration.
 
 MIT license.
+
+## Hardware design
+
+- [Original ULP schematic](hardware/Schematics.png)
+- [Editable KiCad schematic](hardware/KiCad/ESP32S_RFM95W_BME280_ULP.kicad_sch) and [project](hardware/KiCad/ESP32S_RFM95W_BME280_ULP.kicad_pro)
+
+These are migrated historical design files, not a newly validated PCB or a guarantee of compatibility with every firmware revision. The empty PCB and local KiCad preferences are intentionally omitted.
