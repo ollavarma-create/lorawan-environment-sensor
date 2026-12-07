@@ -13,22 +13,36 @@
 // WiFi – tarvitaan VAIN OTA-päivityksiä varten
 // Laitteen on normaalisti deep sleepissä eikä tarvitse WiFiä.
 // Kirjoita oikeat arvot tai aseta NVS:ään: nvsCfg.setWifiSSID / setWifiPass
+// Optional local credentials; never commit secrets.
+#if __has_include("secrets.local.h")
+#include "secrets.local.h"
+#endif
+#ifndef DEFAULT_WIFI_SSID
 #define DEFAULT_WIFI_SSID ""
+#endif
+#ifndef DEFAULT_WIFI_PASS
 #define DEFAULT_WIFI_PASS ""
+#endif
 
 // OTA – ArduinoOTA-asetukset
 // Isäntänimi muodostuu automaattisesti: "lorawan-" + 4 viimeistä MAC-tavua (hex)
 // Esim. "lorawan-ce0c98"  → näkyy Arduino IDE:n Portit-valikossa
 #define OTA_HOSTNAME_PREFIX "lorawan-"
+#ifndef OTA_PASSWORD
 #define OTA_PASSWORD ""
+#endif
 #define OTA_TIMEOUT_SEC     300         // Kuinka kauan odotetaan OTA-pushia (sekuntia)
 
 // -----------------------------------------------
 // LoRaWAN avaimet – VAIHDA OMAT ARVOSI
 // Sama kaikille laitteille. devEUI generoidaan automaattisesti MAC:sta.
 // Huom: joinEUI on 8 tavua = max 16 hex-merkkiä (uint64_t)
+#ifndef DEFAULT_JOIN_EUI
 #define DEFAULT_JOIN_EUI 0x0000000000000000ULL
+#endif
+#ifndef DEFAULT_APP_KEY
 #define DEFAULT_APP_KEY { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 }
+#endif
 
 // -----------------------------------------------
 // Akun mittaus – voltage divider, GPIO-ohjattu GND
