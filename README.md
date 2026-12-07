@@ -1,3 +1,5 @@
+[![CI](https://github.com/ollavarma-create/lorawan-environment-sensor/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ollavarma-create/lorawan-environment-sensor/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 # LoRaWAN Environment Sensor
 
 ESP32, RFM95W (SX1276) and BME280 environmental monitoring using LoRaWAN EU868 and ChirpStack. This repository contains the migrated PlatformIO firmware, with temperature, humidity, pressure and battery telemetry. The existing four-byte payload is unchanged.
