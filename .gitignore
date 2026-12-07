@@ -6,3 +6,5 @@
 
 .pio/
 .vscode/
+
+/src/secrets.local.h
